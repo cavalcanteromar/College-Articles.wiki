@@ -1,1 +1,1 @@
-Welcome to the college subjects
+Bem vindo, ao processo de instalação
