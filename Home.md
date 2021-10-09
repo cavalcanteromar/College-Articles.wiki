@@ -1,1 +1,1 @@
-Welcome to the Cardapio-de-mat-rias wiki!
+Welcome to the College Subjects
