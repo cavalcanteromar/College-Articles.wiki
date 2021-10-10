@@ -59,4 +59,4 @@
 
 ## Nosso time de desenvolvedores :octocat:
 
-Copyright :copyright: 2021- Material Menu
+Copyright :copyright: 2021 - College-Articles
